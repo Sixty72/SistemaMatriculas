@@ -1,0 +1,84 @@
+{
+  "info": {
+    "name": "Sistema de Matrículas - API",
+    "description": "Pruebas de los endpoints solicitados en el control práctico.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Verificar API",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "Listar estudiantes",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/estudiantes"
+      }
+    },
+    {
+      "name": "Registrar estudiante",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombres\": \"María\",\n  \"apellidos\": \"Condori\",\n  \"codigo\": \"EST004\",\n  \"correo\": \"maria@gmail.com\"\n}"
+        },
+        "url": "{{baseUrl}}/api/estudiantes"
+      }
+    },
+    {
+      "name": "Listar cursos",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/cursos"
+      }
+    },
+    {
+      "name": "Registrar matrícula",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"estudiante_id\": 1,\n  \"curso_id\": 1,\n  \"semestre\": \"2026-II\"\n}"
+        },
+        "url": "{{baseUrl}}/api/matriculas"
+      }
+    },
+    {
+      "name": "Listar matrículas",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/matriculas"
+      }
+    },
+    {
+      "name": "Eliminar matrícula (cambiar ID)",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/matriculas/1"
+      }
+    }
+  ]
+}

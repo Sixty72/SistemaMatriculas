@@ -1,0 +1,15 @@
+SISTEMA DE MATRICULAS - INICIO RAPIDO
+
+1) Inicia MySQL en XAMPP.
+2) Abre http://localhost/phpmyadmin e importa:
+   database/sistema_matriculas.sql
+3) Abre una terminal en esta carpeta.
+4) Ejecuta:
+   npm install
+   npm run dev
+5) Abre en el navegador:
+   http://localhost:5173
+
+La API funciona en http://localhost:3000
+La configuracion local de MySQL esta en backend/.env
+Lee README.md para instrucciones y solucion de problemas.
